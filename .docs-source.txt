@@ -1,3 +1,3 @@
 source: aon-co-jp/rs-whisper
-commit: 82c2dc36adcece8e1c3bc91b8c39e5d033a3454a
-updated: 2026-11-27T06:14:10Z
+commit: 88b4f826d8f3d62d1764153121bde56f2d22ae4e
+updated: 2026-12-08T08:43:40Z
