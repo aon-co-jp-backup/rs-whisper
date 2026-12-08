@@ -7,7 +7,7 @@
 ## 日本語
 1. **ライセンス**: MIT。whisper.cpp(MIT)由来で、元の著作権表示(`LICENSE`)を残す。依存や再利用するコードは MIT と両立するもの(例: Apache-2.0)だけにする。
 2. **正直な報告**: 「できた」と書くのは、C++ 版と同じ入力で出力を比べ、一致を確かめた後だけ。一致しない・未確認の部分は、そのまま書く。
-3. **API**: 新しい REST は作らない。外から呼ぶ入口は Connect(`POST /<パッケージ>.<Service>/<Method>`、JSON)、サービス間は gRPC。JSON は RS-JSON を使い、他の JSON 部品と二重に使わない。
+3. **API**: 新しい REST は作らない。外から呼ぶ入口は Connect(`POST /<パッケージ>.<Service>/<Method>`、JSON)、サービス間は gRPC。JSON は RJSON を使い、他の JSON 部品と二重に使わない。
 4. **Node.js は使わない**。
 5. **秘密を書かない**: パスワード・トークン・鍵を、リポジトリ・ログ・文書に入れない。
 6. **場所**: 開発・試験は手元 PC(WSL)。VPS は読み取りと、バックアップ付きの配備確認だけ。
@@ -17,7 +17,7 @@
 ## English
 1. **License**: MIT. It derives from whisper.cpp (MIT), so the original copyright notice (`LICENSE`) stays. Dependencies and reused code must be compatible with MIT (for example Apache-2.0).
 2. **Honest reporting**: write "done" only after comparing output with the C++ version on the same input and confirming a match. Say plainly what does not match or has not been checked.
-3. **API**: no new REST. Entry points called from outside use Connect (`POST /<package>.<Service>/<Method>`, JSON); service-to-service uses gRPC. JSON goes through RS-JSON, never together with another JSON library.
+3. **API**: no new REST. Entry points called from outside use Connect (`POST /<package>.<Service>/<Method>`, JSON); service-to-service uses gRPC. JSON goes through RJSON, never together with another JSON library.
 4. **No Node.js.**
 5. **No secrets**: never put passwords, tokens or keys in the repository, logs or documents.
 6. **Where we work**: development and testing on the local PC (WSL). The VPS is only for reading and for deployment checks with a backup.
@@ -27,7 +27,7 @@
 ## 简体中文
 1. **许可证**:MIT。本项目源自 whisper.cpp(MIT),因此保留原版权声明(`LICENSE`)。依赖和复用的代码必须与 MIT 兼容(例如 Apache-2.0)。
 2. **如实汇报**:只有在用同样的输入与 C++ 版对比输出并确认一致之后,才写“完成”。不一致或尚未验证的部分要直接写明。
-3. **API**:不新增 REST。对外调用的入口使用 Connect(`POST /<包名>.<Service>/<Method>`,JSON);服务之间使用 gRPC。JSON 统一使用 RS-JSON,不与其他 JSON 库混用。
+3. **API**:不新增 REST。对外调用的入口使用 Connect(`POST /<包名>.<Service>/<Method>`,JSON);服务之间使用 gRPC。JSON 统一使用 RJSON,不与其他 JSON 库混用。
 4. **不使用 Node.js。**
 5. **不写入机密**:密码、令牌和密钥不得出现在仓库、日志或文档中。
 6. **工作地点**:开发和测试在本地电脑(WSL)上进行。VPS 只用于读取,以及带备份的部署检查。
@@ -37,7 +37,7 @@
 ## 繁體中文
 1. **授權**:MIT。本專案源自 whisper.cpp(MIT),因此保留原著作權聲明(`LICENSE`)。相依套件與重用的程式碼必須與 MIT 相容(例如 Apache-2.0)。
 2. **如實回報**:只有在以相同輸入與 C++ 版比對輸出並確認一致之後,才寫「完成」。不一致或尚未驗證的部分要直接寫明。
-3. **API**:不新增 REST。對外呼叫的入口使用 Connect(`POST /<套件名>.<Service>/<Method>`,JSON);服務之間使用 gRPC。JSON 統一使用 RS-JSON,不與其他 JSON 函式庫混用。
+3. **API**:不新增 REST。對外呼叫的入口使用 Connect(`POST /<套件名>.<Service>/<Method>`,JSON);服務之間使用 gRPC。JSON 統一使用 RJSON,不與其他 JSON 函式庫混用。
 4. **不使用 Node.js。**
 5. **不寫入機密**:密碼、權杖與金鑰不得出現在儲存庫、日誌或文件中。
 6. **工作地點**:開發與測試在本機電腦(WSL)上進行。VPS 僅用於讀取,以及附有備份的部署檢查。
@@ -47,7 +47,7 @@
 ## 한국어
 1. **라이선스**: MIT입니다. whisper.cpp(MIT)에서 파생되었으므로 원래의 저작권 표시(`LICENSE`)를 유지합니다. 의존성과 재사용하는 코드는 MIT와 호환되는 것(예: Apache-2.0)만 씁니다.
 2. **정직한 보고**: C++ 버전과 같은 입력으로 출력을 비교해 일치를 확인한 뒤에만 "완료"라고 씁니다. 일치하지 않거나 확인하지 못한 부분은 그대로 적습니다.
-3. **API**: 새 REST는 만들지 않습니다. 외부에서 호출하는 입구는 Connect(`POST /<패키지>.<Service>/<Method>`, JSON)를, 서비스 사이는 gRPC를 씁니다. JSON은 RS-JSON으로 처리하며 다른 JSON 라이브러리와 함께 쓰지 않습니다.
+3. **API**: 새 REST는 만들지 않습니다. 외부에서 호출하는 입구는 Connect(`POST /<패키지>.<Service>/<Method>`, JSON)를, 서비스 사이는 gRPC를 씁니다. JSON은 RJSON으로 처리하며 다른 JSON 라이브러리와 함께 쓰지 않습니다.
 4. **Node.js는 쓰지 않습니다.**
 5. **비밀 정보를 적지 않습니다**: 비밀번호, 토큰, 키를 저장소·로그·문서에 넣지 않습니다.
 6. **작업 장소**: 개발과 시험은 로컬 PC(WSL)에서 합니다. VPS는 읽기와 백업을 갖춘 배포 확인에만 씁니다.
@@ -57,7 +57,7 @@
 ## Deutsch
 1. **Lizenz**: MIT. Das Projekt leitet sich von whisper.cpp (MIT) ab; daher bleibt der ursprüngliche Urheberrechtshinweis (`LICENSE`) erhalten. Abhängigkeiten und wiederverwendeter Code müssen mit MIT vereinbar sein (zum Beispiel Apache-2.0).
 2. **Ehrliche Berichte**: „Fertig“ schreiben wir erst, nachdem die Ausgabe bei gleicher Eingabe mit der C++-Version verglichen und als übereinstimmend bestätigt wurde. Was nicht übereinstimmt oder ungeprüft ist, wird offen benannt.
-3. **API**: keine neuen REST-Schnittstellen. Von außen aufgerufene Einstiegspunkte nutzen Connect (`POST /<Paket>.<Service>/<Methode>`, JSON), zwischen Diensten wird gRPC verwendet. JSON läuft über RS-JSON, nie zusammen mit einer anderen JSON-Bibliothek.
+3. **API**: keine neuen REST-Schnittstellen. Von außen aufgerufene Einstiegspunkte nutzen Connect (`POST /<Paket>.<Service>/<Methode>`, JSON), zwischen Diensten wird gRPC verwendet. JSON läuft über RJSON, nie zusammen mit einer anderen JSON-Bibliothek.
 4. **Kein Node.js.**
 5. **Keine Geheimnisse**: Passwörter, Token und Schlüssel gehören weder ins Repository noch in Logs oder Dokumente.
 6. **Arbeitsort**: Entwicklung und Tests auf dem lokalen PC (WSL). Der VPS dient nur zum Lesen und für Deployment-Prüfungen mit Sicherung.
@@ -67,7 +67,7 @@
 ## Français
 1. **Licence** : MIT. Le projet dérive de whisper.cpp (MIT) ; la mention de droits d'auteur d'origine (`LICENSE`) est donc conservée. Les dépendances et le code réutilisé doivent être compatibles avec la licence MIT (par exemple Apache-2.0).
 2. **Rapports honnêtes** : on n'écrit « terminé » qu'après avoir comparé la sortie avec celle de la version C++ sur la même entrée et confirmé la concordance. Ce qui ne concorde pas ou n'a pas été vérifié est dit clairement.
-3. **API** : pas de nouvelle API REST. Les points d'entrée appelés de l'extérieur utilisent Connect (`POST /<paquet>.<Service>/<Méthode>`, JSON) ; entre services, on utilise gRPC. Le JSON passe par RS-JSON, jamais en parallèle d'une autre bibliothèque JSON.
+3. **API** : pas de nouvelle API REST. Les points d'entrée appelés de l'extérieur utilisent Connect (`POST /<paquet>.<Service>/<Méthode>`, JSON) ; entre services, on utilise gRPC. Le JSON passe par RJSON, jamais en parallèle d'une autre bibliothèque JSON.
 4. **Pas de Node.js.**
 5. **Pas de secrets** : aucun mot de passe, jeton ou clé dans le dépôt, les journaux ou les documents.
 6. **Lieu de travail** : développement et tests sur le PC local (WSL). Le VPS ne sert qu'à la lecture et aux vérifications de déploiement avec sauvegarde.
@@ -77,7 +77,7 @@
 ## Español
 1. **Licencia**: MIT. El proyecto deriva de whisper.cpp (MIT), por lo que se conserva el aviso de derechos de autor original (`LICENSE`). Las dependencias y el código reutilizado deben ser compatibles con MIT (por ejemplo, Apache-2.0).
 2. **Informes honestos**: solo se escribe «terminado» después de comparar la salida con la de la versión en C++ con la misma entrada y confirmar que coincide. Lo que no coincide o no se ha comprobado se dice con claridad.
-3. **API**: no se crean nuevas API REST. Los puntos de entrada que se llaman desde fuera usan Connect (`POST /<paquete>.<Service>/<Método>`, JSON); entre servicios se usa gRPC. El JSON pasa por RS-JSON, nunca junto con otra biblioteca JSON.
+3. **API**: no se crean nuevas API REST. Los puntos de entrada que se llaman desde fuera usan Connect (`POST /<paquete>.<Service>/<Método>`, JSON); entre servicios se usa gRPC. El JSON pasa por RJSON, nunca junto con otra biblioteca JSON.
 4. **Sin Node.js.**
 5. **Sin secretos**: no se incluyen contraseñas, tokens ni claves en el repositorio, los registros ni los documentos.
 6. **Dónde se trabaja**: el desarrollo y las pruebas se hacen en el PC local (WSL). El VPS solo se usa para lectura y para comprobar despliegues con copia de seguridad.
@@ -87,7 +87,7 @@
 ## Português
 1. **Licença**: MIT. O projeto deriva do whisper.cpp (MIT), por isso o aviso de direitos autorais original (`LICENSE`) é mantido. Dependências e código reutilizado devem ser compatíveis com a MIT (por exemplo, Apache-2.0).
 2. **Relatos honestos**: só escrevemos «concluído» depois de comparar a saída com a da versão em C++ na mesma entrada e confirmar que coincide. O que não coincide ou não foi verificado é dito com clareza.
-3. **API**: nada de novas APIs REST. Os pontos de entrada chamados de fora usam Connect (`POST /<pacote>.<Service>/<Método>`, JSON); entre serviços usa-se gRPC. O JSON passa pelo RS-JSON, nunca junto com outra biblioteca JSON.
+3. **API**: nada de novas APIs REST. Os pontos de entrada chamados de fora usam Connect (`POST /<pacote>.<Service>/<Método>`, JSON); entre serviços usa-se gRPC. O JSON passa pelo RJSON, nunca junto com outra biblioteca JSON.
 4. **Sem Node.js.**
 5. **Sem segredos**: nenhuma senha, token ou chave no repositório, nos logs ou nos documentos.
 6. **Onde trabalhamos**: desenvolvimento e testes no PC local (WSL). O VPS serve apenas para leitura e para verificações de implantação com backup.
@@ -97,7 +97,7 @@
 ## Русский
 1. **Лицензия**: MIT. Проект произведён от whisper.cpp (MIT), поэтому исходное уведомление об авторских правах (`LICENSE`) сохраняется. Зависимости и повторно используемый код должны быть совместимы с MIT (например, Apache-2.0).
 2. **Честные отчёты**: «готово» пишем только после того, как результат сравнён с версией на C++ на одних и тех же входных данных и совпадение подтверждено. О том, что не совпадает или не проверено, говорим прямо.
-3. **API**: новых REST-интерфейсов не создаём. Точки входа, которые вызываются снаружи, используют Connect (`POST /<пакет>.<Service>/<Method>`, JSON); между сервисами применяется gRPC. JSON обрабатывается через RS-JSON и никогда не совмещается с другой библиотекой JSON.
+3. **API**: новых REST-интерфейсов не создаём. Точки входа, которые вызываются снаружи, используют Connect (`POST /<пакет>.<Service>/<Method>`, JSON); между сервисами применяется gRPC. JSON обрабатывается через RJSON и никогда не совмещается с другой библиотекой JSON.
 4. **Node.js не используем.**
 5. **Секреты не записываем**: пароли, токены и ключи не попадают ни в репозиторий, ни в журналы, ни в документы.
 6. **Где работаем**: разработка и тесты — на локальном ПК (WSL). VPS нужен только для чтения и проверки развёртывания с резервной копией.
@@ -109,7 +109,7 @@
 
 1. **الترخيص**: MIT. المشروع مشتق من whisper.cpp (بترخيص MIT)، لذا يبقى إشعار حقوق النشر الأصلي (`LICENSE`) كما هو. ويجب أن تكون الاعتماديات والشيفرة المُعاد استخدامها متوافقة مع MIT (مثل Apache-2.0).
 2. **الإبلاغ بصدق**: لا نكتب «اكتمل» إلا بعد مقارنة المخرجات بإصدار C++ على المدخلات نفسها والتأكد من التطابق. وما لا يتطابق أو لم يُتحقَّق منه نذكره صراحةً.
-3. **واجهات البرمجة**: لا نُنشئ واجهات REST جديدة. تستخدم نقاط الدخول التي تُستدعى من الخارج بروتوكول Connect (‏`POST /<الحزمة>.<Service>/<Method>`، بصيغة JSON)، وتستخدم الاتصالات بين الخدمات بروتوكول gRPC. وتُعالَج صيغة JSON عبر RS-JSON ولا تُستخدم معها مكتبة JSON أخرى.
+3. **واجهات البرمجة**: لا نُنشئ واجهات REST جديدة. تستخدم نقاط الدخول التي تُستدعى من الخارج بروتوكول Connect (‏`POST /<الحزمة>.<Service>/<Method>`، بصيغة JSON)، وتستخدم الاتصالات بين الخدمات بروتوكول gRPC. وتُعالَج صيغة JSON عبر RJSON ولا تُستخدم معها مكتبة JSON أخرى.
 4. **لا نستخدم Node.js.**
 5. **لا أسرار في الملفات**: لا تُكتب كلمات المرور ولا الرموز المميّزة ولا المفاتيح في المستودع أو السجلات أو الوثائق.
 6. **مكان العمل**: التطوير والاختبار على الحاسوب المحلي (WSL). أما الخادم VPS فيُستخدم للقراءة وللتحقق من النشر مع نسخة احتياطية فقط.
@@ -123,7 +123,7 @@
 
 ۱. **مجوز**: MIT. این پروژه از whisper.cpp (با مجوز MIT) مشتق شده است، پس اعلان حق نشر اصلی (`LICENSE`) حفظ می‌شود. وابستگی‌ها و کدهای بازاستفاده‌شده باید با MIT سازگار باشند (مثلاً Apache-2.0).
 ۲. **گزارش صادقانه**: فقط پس از مقایسهٔ خروجی با نسخهٔ C++ روی ورودی یکسان و تأیید تطابق، می‌نویسیم «انجام شد». آنچه مطابقت ندارد یا بررسی نشده است را صریحاً می‌گوییم.
-۳. **API**: هیچ REST تازه‌ای ساخته نمی‌شود. نقاط ورودی‌ای که از بیرون فراخوانی می‌شوند از Connect (‏`POST /<بسته>.<Service>/<Method>`، با JSON) و ارتباط میان سرویس‌ها از gRPC استفاده می‌کند. JSON از طریق RS-JSON پردازش می‌شود و هرگز همراه با کتابخانهٔ JSON دیگری به کار نمی‌رود.
+۳. **API**: هیچ REST تازه‌ای ساخته نمی‌شود. نقاط ورودی‌ای که از بیرون فراخوانی می‌شوند از Connect (‏`POST /<بسته>.<Service>/<Method>`، با JSON) و ارتباط میان سرویس‌ها از gRPC استفاده می‌کند. JSON از طریق RJSON پردازش می‌شود و هرگز همراه با کتابخانهٔ JSON دیگری به کار نمی‌رود.
 ۴. **از Node.js استفاده نمی‌کنیم.**
 ۵. **رازی نمی‌نویسیم**: گذرواژه، توکن و کلید در مخزن، گزارش‌ها و اسناد قرار نمی‌گیرد.
 ۶. **محل کار**: توسعه و آزمایش روی رایانهٔ محلی (WSL) انجام می‌شود. VPS فقط برای خواندن و بررسی استقرار همراه با پشتیبان به کار می‌رود.
